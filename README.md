@@ -28,10 +28,6 @@ python src/fraud_detection.py --review-cost 10 --folds 5
 python src/predict.py path/to/new_transactions.csv
 ```
 
-No dataset yet? `python src/fraud_detection.py --synthetic` runs on generated demo data to check the code works. **Do not report synthetic numbers as results.**
-
-The walkthrough notebook is in `notebooks/fraud_detection_walkthrough.ipynb`.
-
 ## Project structure
 
 ```

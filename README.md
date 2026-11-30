@@ -58,7 +58,6 @@ python src/predict.py path/to/new_transactions.csv
 
 The $5 figure is an illustrative assumption, not an industry benchmark. Results depend on it, so re-run with your own number.
 
-## Results
 # Results (kaggle data)
 
 Rows: 284,807 | Frauds: 492 (0.173%) | Review cost: $5.00 | 5-fold CV

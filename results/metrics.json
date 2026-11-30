@@ -1,0 +1,96 @@
+{
+  "data_source": "kaggle",
+  "n_rows": 284807,
+  "n_frauds": 492,
+  "review_cost": 5.0,
+  "folds": 5,
+  "best_model": "XGBoost (scale_pos_weight)",
+  "cv": [
+    {
+      "model": "XGBoost (scale_pos_weight)",
+      "PR-AUC mean": 0.848711701553594,
+      "PR-AUC std": 0.017212099225577652,
+      "ROC-AUC (OOF)": 0.9827394239674135,
+      "cost-opt threshold": 0.054262204049620746,
+      "OOF cost ($)": 12573.229999999998
+    },
+    {
+      "model": "Random Forest + SMOTE",
+      "PR-AUC mean": 0.847974871005578,
+      "PR-AUC std": 0.02099380391774013,
+      "ROC-AUC (OOF)": 0.9798399820460019,
+      "cost-opt threshold": 0.12000000000000001,
+      "OOF cost ($)": 10635.45
+    },
+    {
+      "model": "Random Forest (class_weight)",
+      "PR-AUC mean": 0.8433757459433917,
+      "PR-AUC std": 0.019581375302165027,
+      "ROC-AUC (OOF)": 0.9518821446609563,
+      "cost-opt threshold": 0.13,
+      "OOF cost ($)": 12750.909999999998
+    },
+    {
+      "model": "XGBoost + SMOTE",
+      "PR-AUC mean": 0.8398035574233734,
+      "PR-AUC std": 0.018132121581913893,
+      "ROC-AUC (OOF)": 0.9800819597513801,
+      "cost-opt threshold": 0.37,
+      "OOF cost ($)": 12339.39
+    },
+    {
+      "model": "Logistic (baseline)",
+      "PR-AUC mean": 0.7622124784976194,
+      "PR-AUC std": 0.04250817009738669,
+      "ROC-AUC (OOF)": 0.9786906967433628,
+      "cost-opt threshold": 0.025,
+      "OOF cost ($)": 13862.449999999999
+    },
+    {
+      "model": "Logistic (class_weight)",
+      "PR-AUC mean": 0.7476511347159082,
+      "PR-AUC std": 0.050025512551811833,
+      "ROC-AUC (OOF)": 0.9816060398974313,
+      "cost-opt threshold": 0.995,
+      "OOF cost ($)": 13488.06
+    }
+  ],
+  "test": {
+    "PR-AUC": 0.870278254722342,
+    "PR-AUC 95% CI": [
+      0.8109016172217938,
+      0.92743514117359
+    ],
+    "ROC-AUC": 0.9783317589838412,
+    "no_model_cost": 10644.93,
+    "thresholds": [
+      {
+        "threshold rule": "Default 0.5",
+        "threshold": 0.5,
+        "TP": 83,
+        "FN": 15,
+        "FP": 17,
+        "F1": 0.8383838383838383,
+        "cost ($)": 2016.71
+      },
+      {
+        "threshold rule": "F1-optimal",
+        "threshold": 0.7361981272697449,
+        "TP": 81,
+        "FN": 17,
+        "FP": 13,
+        "F1": 0.84375,
+        "cost ($)": 2201.2699999999995
+      },
+      {
+        "threshold rule": "Cost-optimal",
+        "threshold": 0.054262204049620746,
+        "TP": 88,
+        "FN": 10,
+        "FP": 123,
+        "F1": 0.56957928802589,
+        "cost ($)": 2437.71
+      }
+    ]
+  }
+}

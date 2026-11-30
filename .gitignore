@@ -1,0 +1,14 @@
+# Dataset (150 MB) - download from Kaggle, see README
+data/*
+!data/.gitkeep
+
+# Trained models can be large; regenerate with the training script
+models/*.joblib
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
